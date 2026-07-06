@@ -1,0 +1,11 @@
+[
+  {"name":"Widow Pension","benefit":"Monthly pension support","keywords":["widow"],"income_max":10000,"required_docs":["Death certificate","Bank passbook","Income certificate"],"source":"State social welfare scheme"},
+  {"name":"PM Awas Yojana - Urban","benefit":"Housing support/subsidy for eligible households","keywords":["eviction","widow","no_ration_card"],"income_max":25000,"required_docs":["Identity proof","Income certificate","Address proof"],"source":"Government housing scheme"},
+  {"name":"Ayushman Bharat PM-JAY","benefit":"Health cover for eligible vulnerable households","keywords":["asthma","sam_child","elderly","malnutrition"],"income_max":12000,"required_docs":["Aadhaar","Ration card","Family ID"],"source":"National health protection scheme"},
+  {"name":"POSHAN/NRC Referral","benefit":"Nutrition rehabilitation and monitoring","keywords":["sam_child","malnutrition","pregnancy"],"income_max":20000,"required_docs":["MCP card","Anganwadi record","Aadhaar"],"source":"Nutrition support program"},
+  {"name":"PMKVY Skill Training","benefit":"Free skill training and placement linkage","keywords":["job_loss","school_dropout"],"income_max":20000,"required_docs":["Identity proof","Education certificate"],"source":"Skill development scheme"},
+  {"name":"e-Shram Worker Registration","benefit":"Unorganised worker identity and welfare linkage","keywords":["job_loss","farmer"],"income_max":25000,"required_docs":["Aadhaar","Bank account","Mobile number"],"source":"Labour welfare portal"},
+  {"name":"Post-Matric Scholarship","benefit":"Tuition/maintenance support for eligible students","keywords":["student","tribal","school_dropout"],"income_max":15000,"required_docs":["Caste certificate","Income certificate","School ID"],"source":"Education welfare scheme"},
+  {"name":"Disaster Relief Camp Support","benefit":"Shelter, dry ration, and emergency relief","keywords":["flood_zone","eviction","elderly"],"income_max":50000,"required_docs":["Local ID","Camp registration"],"source":"District disaster response"},
+  {"name":"PM-KISAN / Farmer Linkage","benefit":"Income support for small and marginal farmers","keywords":["farmer"],"income_max":20000,"required_docs":["Land record","Bank account","Aadhaar"],"source":"Agriculture support scheme"}
+]
